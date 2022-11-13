@@ -1,3 +1,65 @@
+# Getting started
+
+Adding repository and dependency.
+
+<details>
+<summary>Maven</summary>
+
+### Declare Repository
+```html
+<repository>
+  <id>pvphub-releases</id>
+  <name>PvPHub Development</name>
+  <url>https://maven.pvphub.me/releases</url>
+</repository>
+```
+
+### Declare Dependency
+```html
+<dependency>
+    <groupId>co.pvphub</groupId>
+    <artifactId>ProtocolLibDsl</artifactId>
+    <version>-SNAPSHOT</version>
+</dependency>
+```
+
+</details>
+
+<details>
+<summary>Gradle Groovy</summary>
+
+### Declare Repository
+```kotlin
+maven {
+    url "https://maven.pvphub.me/releases"
+}
+```
+
+### Declare Dependency
+```kotlin
+implementation "co.pvphub:ProtocolLibDsl:-SNAPSHOT"
+```
+
+</details>
+
+<details>
+<summary>Gradle Kotlin</summary>
+
+### Declare Repository
+```kotlin
+maven {
+    url = uri("https://maven.pvphub.me/releases")
+}
+```
+
+### Declare Dependency
+```kotlin
+implementation("co.pvphub:ProtocolLibDsl:-SNAPSHOT")
+```
+
+</details>
+
+
 # Creating a Packet Listener
 
 We can make packet listeners neat and quite handy along the program.
