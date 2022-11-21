@@ -104,7 +104,7 @@ We can call `packet(type)` and use a builder in the block, defining the packet c
 ```kt
 // Will send a kick packet to all connected players
 packet(PacketType.Play.Server.KICK_DISCONNECT) {
-  chatComponents.write(0, WrappedChatComponent.fromText("Kicked because naughty!"))
+  chatComponents + "Kicked becaused naughty!".component() at 0
 }.broadcast()
 ```
 
@@ -112,7 +112,7 @@ packet(PacketType.Play.Server.KICK_DISCONNECT) {
 <summary>Without our DSL (Kotlin)</summary>
 
 ```kotlin
-// Same amount of code but not as easy to read!
+// As you can see, our DSL makes it much more easy to read!
 val packet = ProtocolLibrary.getProtocolManager().createPacket(PacketType.Play.Server.KICK_DISCONNECT)
 packet.chatComponents.write(0, WrappedChatComponent.fromText("Kicked because naughty!"))
 ProtocolLibrary.getProtocolManager().broadcastServerPacket(packet)
